@@ -1,5 +1,9 @@
 # OperatingGame 项目长期记忆
 
+## GitHub 仓库
+- 仓库地址：https://github.com/lifengss/OperatingGame
+- 用户名：lifengss
+
 ## 项目信息
 - 名称：软件产品运营模拟经营游戏（MVP版本）
 - 路径：d:/self_coding/OperatingGame
